@@ -4,7 +4,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { assertPathsWithinWorkspace, assertWithinWorkspaceOrTempDirectory, validateCustomSetting } from './sanitize';
 
-const VERSION = '5.6.4';
+const VERSION = '5.6.5';
 
 async function run() {
   try {
